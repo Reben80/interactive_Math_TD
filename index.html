@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+	<html class="sl-root decks export offline loaded">
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, minimal-ui">
+		<meta charset="utf-8">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<link rel="manifest" href='data:application/manifest+json,{"display": "standalone", "name": "Please Touch the Math"}' />
+		<title>Please Touch the Math</title>
+
+
+		<link rel="stylesheet" type="text/css" href="lib/offline-v2.css">
+
+
+
+	</head>
+	<body class="reveal-viewport theme-font-montserrat theme-color-white-blue">
+		<div class="reveal">
+			<div class="slides">
+				<section data-background-image="deck-74bad7/ed0b80076d381852ce07fc0f12a59eda.png" data-background-opacity="0.45" data-background-color="#0A0B12" data-id="c6c7225d0682"><div class="sl-block" data-block-type="text" style="width: 100%; height: auto; left: 0; top: 0;" data-block-id="df8d9f8be5b6">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    width: 100%;
+    padding: 64px 90px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.82);
+    border-left: 6px solid #4DEBFA;
+    color: #FFFFFF;
+  " data-placeholder-tag="p">
+    <p style="margin: 0 0 14px; color: #8DECF5; font-size: 0.58em; font-weight: bold; letter-spacing: 0.12em; text-transform: uppercase;">
+      Interactive Mathematics Education
+    </p>
+
+    <h1 style="margin: 0 0 14px; color: #FFFFFF; font-size: 2.2em; line-height: 1.12;">
+      Please Touch the Math
+    </h1>
+
+    <h2 style="margin: 0 0 32px; color: #DDE8F4; font-size: 1.05em; line-height: 1.3; font-weight: 500;">
+      Designing Interactive Mathematical Exhibits with TouchDesigner
+    </h2>
+
+    <p style="margin: 0 0 28px; color: #FFFFFF; font-size: 0.68em;">
+      Rebin Muhammad · Montgomery College · MathArtPlay
+    </p>
+
+    <p style="margin: 0; color: #D5DCEC; font-size: 0.62em;">
+      Randolph-Macon College &nbsp;·&nbsp; October 30–31, 2026
+    </p>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="c76c638ea507"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 79px;" data-name="Text 1" data-block-id="9f6e62224b3d">
+    <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 36px 48px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.78);
+    border-left: 6px solid #4DEBFA;
+    color: #F5F7FC;
+  " data-placeholder-tag="p">
+        <h2 style="
+      margin: 0 0 28px;
+      color: #FFFFFF;
+      font-size: 1.45em;
+      line-height: 1.2;
+    ">Math museums work. Can a classroom?</h2>
+
+        <ul style="
+      margin: 0;
+      padding-left: 1.2em;
+      color: #F2F4FA;
+      font-size: 0.85em;
+      line-height: 1.55;
+    ">
+            <li style="margin-bottom: 18px;" class="fragment" data-fragment-index="0">
+                <b style="color: #70E6F0;">They touch it.</b>
+                At museums such as MoMath, people engage deeply with mathematics when they can touch, manipulate, and experiment.
+            </li>
+            <li style="margin-bottom: 18px;" class="fragment" data-fragment-index="1">
+                <b style="color: #FFDB52;">Few students go.</b>
+                Few of our students will ever visit a mathematics museum.
+            </li>
+            <li class="fragment" data-fragment-index="2">
+                <b style="color: #FF78AA;">Bring it to class.</b>
+                We can build many of those same experiences into our courses.
+            </li>
+        </ul>
+    </div>
+</div></section><section data-background-color="#0A0B12" data-id="7f68c22cdf12"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 0px;" data-name="Text 1" data-block-id="c4bbd8a50b1b">
+  <div class="sl-block-content fragment" data-fragment-index="0" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    color: #F5F7FC;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 22px; color: #FFFFFF; font-size: 1.4em;">
+      The Software: Two Tools
+    </h2>
+
+    <div style="display: flex; gap: 28px; justify-content: center; align-items: stretch;">
+
+      <div style="
+        box-sizing: border-box;
+        width: 47%;
+        padding: 22px 28px;
+        text-align: center;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #4DEBFA;
+      ">
+        <div style="height: 145px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+          <img alt="TouchDesigner logo" style="display: block; max-width: 145px; max-height: 135px; width: auto; height: auto; object-fit: contain; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/ab3b38e48daca98a056e43dd7f34ee71.png">
+        </div>
+
+        <h3 style="margin: 0 0 8px; color: #70E6F0;">TouchDesigner</h3>
+        <p style="margin: 0 0 16px; color: #FFDB52; font-size: 0.66em;">
+          <b>Free for non-commercial use</b>
+        </p>
+        <ul style="margin: 0; padding-left: 1.2em; text-align: left; color: #F2F4FA; font-size: 0.62em; line-height: 1.5;">
+          <li>Builds real-time interactive visuals</li>
+          <li>Uses a node-based interface</li>
+          <li>Works with installations and live displays</li>
+        </ul>
+      </div>
+
+      <div style="
+        box-sizing: border-box;
+        width: 47%;
+        padding: 22px 28px;
+        text-align: center;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #FF5C9E;
+      ">
+        <div style="height: 145px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px;">
+          <img alt="TouchOSC logo" style="display: block; max-width: 145px; max-height: 135px; width: auto; height: auto; object-fit: contain; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/7d0e18cc193a8043480875e607da656a.png">
+        </div>
+
+        <h3 style="margin: 0 0 8px; color: #FF78AA;">TouchOSC</h3>
+        <p style="margin: 0 0 16px; color: #FFDB52; font-size: 0.66em;">
+          <b>About $20, one-time purchase</b>
+        </p>
+        <ul style="margin: 0; padding-left: 1.2em; text-align: left; color: #F2F4FA; font-size: 0.62em; line-height: 1.5;">
+          <li>Turns a tablet into a control panel</li>
+          <li>Lets you create sliders, buttons, and pads</li>
+          <li>Sends controls to TouchDesigner over Wi-Fi</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="583f205c2312"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 0px;" data-name="Text 1" data-block-id="aa6322cad405">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    color: #F5F7FC;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 8px; color: #FFFFFF; font-size: 1.35em;">
+      The iPad: A Control Panel for the Exhibit
+    </h2>
+    <p style="margin: 0 0 22px; color: #D5DCEC; font-size: 0.6em;">
+      Students use TouchOSC to control the display.
+    </p>
+
+    <div style="display: flex; gap: 28px; align-items: center;">
+      <div style="width: 64%; padding: 10px; background: rgba(255,255,255,0.06);">
+        <img alt="TouchOSC control panel displayed on an iPad" style="display: block; width: 100%; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/1cd700c287adcd8e9d4dad6174fb3516.png">
+      </div>
+
+      <div style="width: 36%; padding: 22px 24px; background: rgba(255,255,255,0.06);">
+        <p style="margin: 0 0 16px; color: #70E6F0; font-size: 0.64em;">
+          <b>Choose</b><br>
+          Select an equation
+        </p>
+        <p style="margin: 0 0 16px; color: #FFDB52; font-size: 0.64em;">
+          <b>Adjust</b><br>
+          Set the starting point and step size
+        </p>
+        <p style="margin: 0; color: #FF78AA; font-size: 0.64em;">
+          <b>Control</b><br>
+          Change the exhibit from the tablet
+        </p>
+      </div>
+    </div>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="78fd5bd9a10d"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0; top: 72px;" data-name="Text 1" data-block-id="cfa640bc42fc">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 24px 40px;
+    text-align: left;
+    color: #F5F7FC;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 22px; color: #FFFFFF; font-size: 1.35em;">
+      Three MIDI Controllers, Three Exhibits
+    </h2>
+
+    <div style="display: flex; gap: 22px; align-items: stretch;">
+
+      <div style="box-sizing: border-box; width: 33.3%; padding: 18px; text-align: center; background: rgba(255,255,255,0.06); border-top: 4px solid #70E6F0;">
+        <div style="height: 190px; display: flex; align-items: center; justify-content: center;">
+          <img alt="Akai LPD8 MIDI controller" style="display: block; max-width: 100%; max-height: 180px; width: auto; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/82518ef06904c088e78bef1d48f57e3d.jpg">
+        </div>
+        <h3 style="margin: 10px 0 6px; color: #70E6F0; font-size: 0.9em;">Akai LPD8</h3>
+        <p style="margin: 0 0 8px; color: #D5DCEC; font-size: 0.65em;">8 pads · 8 knobs</p>
+        <p style="margin: 0 0 10px; color: #FFDB52; font-size: 0.65em;"><b>About $50</b></p>
+        <p style="margin: 0; color: #FFFFFF; font-size: 0.68em;"><b>Guess the Color</b></p>
+      </div>
+
+      <div style="box-sizing: border-box; width: 33.3%; padding: 18px; text-align: center; background: rgba(255,255,255,0.06); border-top: 4px solid #FF78AA;">
+        <div style="height: 190px; display: flex; align-items: center; justify-content: center;">
+          <img alt="MIDI Fighter Spectra controller with 16 pads" style="display: block; max-width: 100%; max-height: 180px; width: auto; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/bbc39b77a4df72a1fced77af4250da4d.jpg">
+        </div>
+        <h3 style="margin: 10px 0 6px; color: #FF78AA; font-size: 0.9em;">MIDI Fighter Spectra</h3>
+        <p style="margin: 0 0 8px; color: #D5DCEC; font-size: 0.65em;">16 pads · 4 × 4 grid</p>
+        <p style="margin: 0 0 10px; color: #FFDB52; font-size: 0.65em;"><b>About $250 used on eBay</b></p>
+        <p style="margin: 0; color: #FFFFFF; font-size: 0.68em;"><b>Lights Out</b></p>
+      </div>
+
+      <div style="box-sizing: border-box; width: 33.3%; padding: 18px; text-align: center; background: rgba(255,255,255,0.06); border-top: 4px solid #FFDB52;">
+        <div style="height: 190px; display: flex; align-items: center; justify-content: center;">
+          <img alt="MIDI Fighter 64 controller with 64 pads" style="display: block; max-width: 100%; max-height: 180px; width: auto; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/744b1fed9ae5c0c2957d99e725c6cbc1.jpg">
+        </div>
+        <h3 style="margin: 10px 0 6px; color: #FFDB52; font-size: 0.9em;">MIDI Fighter 64</h3>
+        <p style="margin: 0 0 8px; color: #D5DCEC; font-size: 0.65em;">64 pads · 8 × 8 grid</p>
+        <p style="margin: 0 0 10px; color: #FFDB52; font-size: 0.65em;"><b>About $400 used on eBay</b></p>
+        <p style="margin: 0; color: #FFFFFF; font-size: 0.68em;"><b>Game of Life</b></p>
+      </div>
+
+    </div>
+  </div>
+</div></section><section data-id="bee8c6d9b6dc"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="af0f54cc7710">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 30px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 10px; color: #FFFFFF;">
+      Touchscreen or MIDI Pads?
+    </h2>
+    <p style="margin: 0 0 24px; color: #D5DCEC; font-size: 0.6em;">
+      Choose the controller that fits the way students will interact.
+    </p>
+
+    <div style="display: flex; gap: 22px; align-items: stretch;">
+      <div style="
+        box-sizing: border-box;
+        width: 50%;
+        padding: 22px 26px;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #70E6F0;
+      ">
+        <h3 style="margin: 0 0 14px; color: #70E6F0;">iPad · TouchOSC</h3>
+        <p style="margin: 0 0 12px; color: #FFFFFF; font-size: 0.66em; line-height: 1.45;">
+          <b>Best for:</b> custom panels with sliders, labels, and changing controls.
+        </p>
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.6em; line-height: 1.45;">
+          Easy to redesign for each exhibit. The tradeoff: screen space is limited, and the controls are not physical.
+        </p>
+      </div>
+
+      <div style="
+        box-sizing: border-box;
+        width: 50%;
+        padding: 22px 26px;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #FF78AA;
+      ">
+        <h3 style="margin: 0 0 14px; color: #FF78AA;">MIDI · Physical Pads</h3>
+        <p style="margin: 0 0 12px; color: #FFFFFF; font-size: 0.66em; line-height: 1.45;">
+          <b>Best for:</b> games, quick presses, and hands-on group play.
+        </p>
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.6em; line-height: 1.45;">
+          Students enjoy pressing real buttons and pads. The tradeoff: the layout is set by the controller.
+        </p>
+      </div>
+    </div>
+
+    <p style="margin: 22px 0 0; text-align: center; color: #FFFFFF; font-size: 0.64em;">
+      <span style="color: #70E6F0;">Adjust and explore?</span> iPad
+      <span style="color: #A9B2C6;">&nbsp; · &nbsp;</span>
+      <span style="color: #FF78AA;">Press and play?</span> MIDI pads
+    </p>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="115692d24538"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="eecc4f40286a">
+  <div class="sl-block-content" data-placeholder-tag="p" style="text-align: left; padding: 28px 44px; box-sizing: border-box; background: rgba(8, 15, 30, 0.82); border-left: 6px solid #4DEBFA;">
+    <h2 style="margin: 0 0 24px; color: #FFFFFF;">Exhibit 1: Slope Fields in Calculus II</h2>
+
+    <div style="display: flex; gap: 30px; align-items: center; text-align: left;">
+      <div style="width: 55%;">
+        <ul style="font-size: 0.62em; line-height: 1.5; color: #F2F4FA; margin: 0; padding-left: 1.2em;">
+          <li>At each point \((x,y)\), the field shows a short segment with slope \(f(x,y)\).</li>
+          <li>A solution curve \(y(x)\) follows the field because its tangent slope is \(y'=f(x,y)\).</li>
+          <li>Euler’s method approximates the curve by stepping forward in increments of \(h\).</li>
+          <li>For an autonomous equation \(y'=f(y)\), equilibrium solutions occur where \(f(y^*)=0\).</li>
+          <li>Students change \(f\) on a tablet and explore how the field and solutions respond.</li>
+        </ul>
+      </div>
+
+      <div style="width: 42%; text-align: center;">
+        <img alt="Slope field with a solution curve" style="width: 100%; max-width: 460px; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/ed0b80076d381852ce07fc0f12a59eda.png">
+        <div style="margin-top: 14px; color: #FFFFFF; font-size: 0.75em; line-height: 1.6;">
+          $$y' = f(x,y)$$
+          $$x_{n+1}=x_n+h,\qquad y_{n+1}=y_n+h\,f(x_n,y_n)$$
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="d8eb3d7f0b3b"><div class="sl-block" data-block-type="text" style="width: 1270px; height: 708px; left: 0px; top: 0px;" data-name="Text 1" data-block-id="42e65c252cc0" data-text-layout="fixed">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 26px 40px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 22px; color: #FFFFFF;">
+      Two Ways to Explore Slope Fields
+    </h2>
+
+    <div style="display: flex; gap: 26px; align-items: stretch;">
+
+      <div style="
+        box-sizing: border-box;
+        width: 50%;
+        padding: 16px;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #FFDB52;
+      ">
+        <h3 style="margin: 0 0 12px; color: #FFDB52;">Quiz Mode</h3>
+        <img alt="Slope field quiz interface with the equation hidden" style="display: block; width: 100%; height: auto; border: 0; margin: 0 0 12px;" data-lazy-loaded="" data-src="deck-74bad7/d38d2c686f42ac4dd479dbba692d4da2.png">
+        <p style="margin: 0; color: #FFFFFF; font-size: 0.62em; line-height: 1.4;">
+          <b>Which equation matches?</b> Look for where the slope is zero and how it changes.
+        </p>
+      </div>
+
+      <div style="
+        box-sizing: border-box;
+        width: 50%;
+        padding: 16px;
+        background: rgba(255,255,255,0.06);
+        border-top: 4px solid #70E6F0;
+      ">
+        <h3 style="margin: 0 0 12px; color: #70E6F0;">Show Mode</h3>
+        <img alt="Slope field display used to explore a differential equation" style="display: block; width: 100%; height: auto; border: 0; margin: 0 0 12px;" data-lazy-loaded="" data-src="deck-74bad7/d10fb9c1989a4ca7d065b1bf16c5fb4e.png">
+        <p style="margin: 0; color: #FFFFFF; font-size: 0.62em; line-height: 1.4;">
+          <b>Reveal and explore.</b> Change the equation, then watch the slope field respond.
+        </p>
+      </div>
+
+    </div>
+
+    <p style="margin: 14px 0 0; color: #AEBBD0; font-size: 0.45em;">
+      Some example equations are adapted from Stewart’s Calculus.
+    </p>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="ed7ae0f84db9">
+<div class="sl-block" data-block-type="iframe" style="width: 1264px; height: 720px; left: 0px; top: -7px;" data-name="Iframe 1" data-block-id="108b710d1e66"><div class="sl-block-content" style="z-index: 11;"><iframe allow="fullscreen; autoplay; accelerometer; geolocation; gyroscope; camera; encrypted-media; microphone; midi" sandbox="allow-forms allow-scripts allow-popups allow-same-origin allow-pointer-lock allow-presentation" data-preload="true" data-autoplay="" data-lazy-loaded="" data-src="https://www.youtube.com/embed/ACA8Hd8yZr8?enablejsapi=1"></iframe></div></div></section><section data-background-color="#0A0B12" data-id="e77978cd9f8f"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="b7aec38961fb">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 24px; color: #FFFFFF;">
+      Exhibit 2: Lights Out in Linear Algebra
+    </h2>
+
+    <div style="display: flex; gap: 32px; align-items: center; text-align: left;">
+      <div style="width: 52%;">
+        <ul style="margin: 0; padding-left: 1.2em; font-size: 0.72em; line-height: 1.5; color: #F2F4FA;">
+          <li style="margin-bottom: 12px;">A grid of lights, played with a pad controller.</li>
+          <li style="margin-bottom: 12px;">Pressing a light flips it and its neighbors.</li>
+          <li style="margin-bottom: 12px;">The goal: turn every light off with as few presses as possible.</li>
+          <li>Each light is either on or off, so we do the arithmetic modulo 2.</li>
+        </ul>
+
+        <div style="
+          margin-top: 20px;
+          padding: 16px 18px;
+          text-align: center;
+          background: rgba(255, 255, 255, 0.07);
+          color: #FFFFFF;
+          font-size: 0.78em;
+          line-height: 1.5;
+        ">
+          $$A\mathbf{x}=\mathbf{b}\pmod 2$$
+          <span style="color: #D5DCEC; font-size: 0.8em;">
+            Which press pattern \(\mathbf{x}\) clears the starting board \(\mathbf{b}\)?
+          </span>
+        </div>
+      </div>
+
+      <div style="width: 42%; text-align: center;">
+        <img alt="Lights Out puzzle board showing a grid of lights" style="display: block; width: 100%; max-width: 420px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/469d4198c0ffd0ee6de66a310c7ea86f.png">
+      </div>
+    </div>
+  </div>
+</div></section><section data-id="b933576db4b9"><div class="sl-block" data-block-type="text" style="width: 790px; height: auto; left: 10px; top: 208.695122px;" data-name="Text 1" data-block-id="d1ed81b348aa">
+    <div class="sl-block-content" style="box-sizing: border-box; padding: 30px 36px; text-align: left; background: rgba(8, 15, 30, 0.86); border-left: 6px solid rgb(255, 92, 158); z-index: 10;" data-placeholder-tag="p">
+        <p style="margin: 0 0 10px; color: #FF78AA; font-size: 0.52em; font-weight: bold; letter-spacing: 0.1em;">
+
+        </p>
+
+        <h2 style="margin: 0 0 24px; color: #FFFFFF; line-height: 1.15;">
+            Lights Out
+        </h2>
+
+        <p style="margin: 0 0 18px; color: #FFDB52; font-size: 0.72em;">
+            <b>1995 · Tiger Electronics</b>
+        </p>
+
+        <p style="margin: 0 0 18px; color: #F2F4FA; font-size: 0.66em; line-height: 1.5;">
+            The familiar handheld game used a 5 × 5 grid of lights and buttons.
+        </p>
+
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.66em; line-height: 1.5;">
+            The challenge: turn every light off by pressing button.
+        </p>
+
+        <p style="margin: 22px 0 0; color: #8DECF5; font-size: 0.62em;">
+            So, what does one press do?
+        </p>
+    </div>
+</div>
+<div class="sl-block" data-block-type="image" style="width: 399.6px; height: 532.8px; left: 853.614634px; top: 105.795122px; min-width: 1px; min-height: 1px;" data-name="Image 1" data-block-id="dec795e7cdf4">
+    <div class="sl-block-content" style="z-index: 11;"><img class="" data-natural-width="225" data-natural-height="300" data-lazy-loaded="" data-src="deck-74bad7/d867242f2caa6bad9dca659d85571eb9.jpeg"></div>
+</div></section><section data-background-color="#0A0B12" data-id="2a35552230ca"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 51px;" data-name="Text 1" data-block-id="2bc3bd503471">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 20px; color: #FFFFFF;">
+      What Does One Press Do?
+    </h2>
+
+    <p style="margin: 0 0 18px; text-align: center;">
+      <img alt="A Lights Out press flips the selected light and its four adjacent neighbors" style="display: block; width: 100%; max-width: 700px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/f7cdc5dc2ff1de563deebee16ada58d5.png">
+    </p>
+
+    <ul style="margin: 0; padding-left: 1.2em; font-size: 0.62em; line-height: 1.5; color: #F2F4FA;">
+      <li style="margin-bottom: 10px;">
+        <b style="color: #FFDB52;">Five lights flip:</b>
+        the selected light and its four orthogonal neighbors.
+      </li>
+      <li style="margin-bottom: 10px;">
+        <b style="color: #70E6F0;">Press twice, cancel out:</b>
+        a light toggled twice returns to its original state.
+      </li>
+      <li>
+        <b style="color: #FF78AA;">Order does not matter:</b>
+        only whether each button is pressed an odd or even number of times matters.
+      </li>
+    </ul>
+
+    <p style="margin: 16px 0 0; text-align: center; color: #FFFFFF; font-size: 0.72em;">
+      $$1+1=0\pmod 2$$
+    </p>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="b2f8e57976f0"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="591182db1518">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 20px; color: #FFFFFF;">
+      A Simple Case: A 2 × 2 Board
+    </h2>
+
+    <div style="display: flex; gap: 30px; align-items: center; text-align: left;">
+      <div style="width: 28%; text-align: center;">
+        <img alt="A 2 by 2 Lights Out board with lights A and B on" style="display: block; width: 100%; max-width: 240px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/d639b305ae6be0a87facee64237cabe6.png">
+        <p style="margin: 10px 0 0; color: #D5DCEC; font-size: 0.55em;">
+          Starting board: A and B are on
+        </p>
+      </div>
+
+      <div style="width: 72%; color: #F2F4FA;">
+        <p style="margin: 0 0 14px; font-size: 0.62em; line-height: 1.4;">
+          Let \(x_A,x_B,x_C,x_D\) be 1 when that button is pressed and 0 otherwise.
+          Each entry of the matrix records whether a press toggles a light.
+        </p>
+
+        <div style="
+          padding: 16px 10px;
+          border-radius: 10px;
+          background: rgba(255, 255, 255, 0.07);
+          color: #FFFFFF;
+          font-size: 0.72em;
+          text-align: center;
+        ">
+          $$\begin{bmatrix}
+          1&amp;1&amp;1&amp;0\\
+          1&amp;1&amp;0&amp;1\\
+          1&amp;0&amp;1&amp;1\\
+          0&amp;1&amp;1&amp;1
+          \end{bmatrix}
+          \begin{bmatrix}
+          x_A\\x_B\\x_C\\x_D
+          \end{bmatrix}
+          \equiv
+          \begin{bmatrix}
+          1\\1\\0\\0
+          \end{bmatrix}
+          \pmod 2$$
+        </div>
+
+        <p style="margin: 14px 0 0; color: #8DECF5; font-size: 0.59em; line-height: 1.4;">
+          Rows correspond to lights A–D; columns correspond to buttons A–D.
+          Solve for \(\mathbf{x}\) so the board ends with every light off.
+        </p>
+      </div>
+    </div>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="92811f025a34"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 64px;" data-name="Text 1" data-block-id="3a7a726ff992">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 18px; color: #FFFFFF;">
+      Solve It: Row-Reduce the Matrix
+    </h2>
+
+    <p style="margin: 0 0 16px; color: #F2F4FA; font-size: 0.62em;">
+      The starting pattern is \(\mathbf{s}=(1,1,0,0)^T\). Row-reduce the augmented matrix over \(\mathbb{F}_2\):
+    </p>
+
+    <div style="
+      margin: 0 auto 16px;
+      padding: 12px 18px;
+      max-width: 850px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.07);
+      color: #FFFFFF;
+      font-size: 0.8em;
+    ">
+      $$\left[\begin{array}{cccc|c}
+      1&amp;1&amp;1&amp;0&amp;1\\
+      1&amp;1&amp;0&amp;1&amp;1\\
+      1&amp;0&amp;1&amp;1&amp;0\\
+      0&amp;1&amp;1&amp;1&amp;0
+      \end{array}\right]
+      \;\longrightarrow\;
+      \left[\begin{array}{cccc|c}
+      1&amp;0&amp;0&amp;0&amp;0\\
+      0&amp;1&amp;0&amp;0&amp;0\\
+      0&amp;0&amp;1&amp;0&amp;1\\
+      0&amp;0&amp;0&amp;1&amp;1
+      \end{array}\right]$$
+    </div>
+
+    <div style="display: flex; gap: 22px; align-items: center;">
+      <div style="
+        box-sizing: border-box;
+        width: 56%;
+        padding: 14px 20px;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.07);
+        color: #F2F4FA;
+        font-size: 0.62em;
+        line-height: 1.45;
+      ">
+        <p style="margin: 0 0 8px; color: #70E6F0;"><b>Solution</b></p>
+        <p style="margin: 0 0 8px;">
+          The reduced matrix gives \(\mathbf{x}=(0,0,1,1)^T\).
+          Press <b>C and D</b>.
+        </p>
+        <p style="margin: 0; color: #D5DCEC;">
+          All row operations use arithmetic modulo 2: adding a row to another row is the same as subtracting it.
+        </p>
+      </div>
+
+      <img alt="Starting 2 by 2 board with lights A and B on" style="display: block; width: 120px; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/d639b305ae6be0a87facee64237cabe6.png">
+
+      <span style="color: #FFDB52; font-size: 1.5em;">→</span>
+
+      <img alt="Solved 2 by 2 board after pressing C and D" style="display: block; width: 120px; height: auto; border: 0; margin: 0;" data-lazy-loaded="" data-src="deck-74bad7/d171974a1e8f06a414a8484564fae2f8.png">
+    </div>
+  </div>
+</div></section><section class="stack" data-id="acc25a7588a7"><section data-background-color="#0A0B12" data-id="d5b2cca06cc7"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0; top: 17px;" data-name="Text 1" data-block-id="a7e8be49875e">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 26px 40px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 10px; color: #FFFFFF;">
+      The Full Game: A 16 × 16 Linear System
+    </h2>
+    <p style="margin: 0 0 18px; color: #D5DCEC; font-size: 0.58em;">
+      One variable for each possible press; one equation for each light.
+    </p>
+
+    <div style="
+      margin: 0 0 20px;
+      padding: 12px 18px;
+      text-align: center;
+      color: #FFFFFF;
+      background: rgba(255,255,255,0.07);
+      font-size: 0.85em;
+    ">
+      $$A\mathbf{x}=\mathbf{b}\quad\text{over }\mathbb{F}_2$$
+      <p style="margin: 6px 0 0; color: #D5DCEC; font-size: 0.65em;">
+        \(A\) encodes which lights each press toggles; arithmetic is modulo 2.
+      </p>
+    </div>
+
+    <div style="display: flex; gap: 26px; align-items: center;">
+      <div style="width: 58%; display: flex; flex-direction: column; gap: 12px; color: #F2F4FA;">
+        <div style="padding: 14px 18px; background: rgba(255,255,255,0.06); border-left: 4px solid #70E6F0;">
+          <b style="color: #70E6F0;">The system has 4 degrees of freedom.</b>
+          <span style="font-size: 0.58em;"> Its matrix has rank 12, so there are 4 independent quiet press patterns.</span>
+        </div>
+
+        <div style="padding: 14px 18px; background: rgba(255,255,255,0.06); border-left: 4px solid #FFDB52;">
+          <b style="color: #FFDB52;">Only 1 in 16 boards is solvable.</b>
+          <span style="font-size: 0.58em;"> Of the \(2^{16}\) possible starting boards, \(2^{12}\) can be cleared.</span>
+        </div>
+
+        <div style="padding: 14px 18px; background: rgba(255,255,255,0.06); border-left: 4px solid #FF78AA;">
+          <b style="color: #FF78AA;">A solvable board has 16 solutions.</b>
+          <span style="font-size: 0.58em;"> Add any quiet press pattern to a solution and the board still clears.</span>
+        </div>
+      </div>
+
+      <div style="width: 42%; text-align: center;">
+        <img alt="A quiet press pattern on a 4 by 4 Lights Out board" style="display: block; width: 100%; max-width: 380px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/f2a40fa596e1e6b7bc415e493562536d.png">
+        <p style="margin: 10px 0 0; font-size: 0.5em; line-height: 1.4; color: #D5DCEC;">
+          A quiet pattern: these eight presses produce no net change.
+        </p>
+      </div>
+    </div>
+  </div>
+</div></section><section data-id="0ce8c5d59275"><div class="sl-block" data-block-type="text" style="width: 1227px; height: 720px; left: 35px; top: 0px;" data-name="Text 1" data-block-id="a61065a3adef" data-text-layout="fixed">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 30px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #FF5C9E;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 10px; color: #FFFFFF;">
+      Why Can One Board Have Many Solutions?
+    </h2>
+    <p style="margin: 0 0 24px; color: #D5DCEC; font-size: 0.6em;">
+      Some combinations of presses cancel out completely.
+    </p>
+
+    <div style="display: flex; gap: 28px; align-items: center;">
+      <div style="width: 40%; text-align: center;">
+        <img alt="A quiet press pattern on a 4 by 4 Lights Out board" style="display: block; width: 100%; max-width: 360px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/f2a40fa596e1e6b7bc415e493562536d.png">
+        <p style="margin: 10px 0 0; color: #D5DCEC; font-size: 0.52em;">
+          Press the marked pads: the board does not change.
+        </p>
+      </div>
+
+      <div style="width: 60%; color: #F2F4FA;">
+        <div style="padding: 16px 20px; margin-bottom: 14px; background: rgba(255,255,255,0.06);">
+          <h3 style="margin: 0 0 8px; color: #70E6F0;">A quiet press pattern</h3>
+          <p style="margin: 0; font-size: 0.58em; line-height: 1.45;">
+            Each marked press toggles several lights. Across the whole pattern, every light is toggled an even number of times—so the net effect is zero.
+          </p>
+        </div>
+
+        <div style="padding: 16px 20px; margin-bottom: 14px; background: rgba(255,255,255,0.06);">
+          <h3 style="margin: 0 0 8px; color: #FFDB52;">Add it to a solution</h3>
+          <p style="margin: 0; font-size: 0.58em; line-height: 1.45;">
+            Start with any press pattern that clears the board. Then add a quiet pattern: the board still clears, because those extra presses make no net change.
+          </p>
+        </div>
+
+        <div style="padding: 16px 20px; background: rgba(255,255,255,0.06);">
+          <h3 style="margin: 0 0 8px; color: #FF78AA;">Why there are 16 solutions</h3>
+          <p style="margin: 0; font-size: 0.58em; line-height: 1.45;">
+            The 4 × 4 game has 4 independent quiet patterns. Combining them gives \(2^4=16\) quiet patterns, including “press nothing.” So each solvable board has 16 press patterns that solve it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section></section><section data-background-color="#0A0B12" data-id="72b8944532bc"><div class="sl-block" data-block-type="iframe" style="width: 1280px; height: 720px; left: 0px; top: 0px;" data-name="Iframe 1" data-block-id="52dc4195f77f"><div class="sl-block-content" style="z-index: 11;"><iframe allow="fullscreen; autoplay; accelerometer; geolocation; gyroscope; camera; encrypted-media; microphone; midi" sandbox="allow-forms allow-scripts allow-popups allow-same-origin allow-pointer-lock allow-presentation" data-preload="true" data-autoplay="" data-lazy-loaded="" data-src="https://www.youtube.com/embed/Yt7_x_XsojM?enablejsapi=1"></iframe></div></div></section><section data-background-color="#0A0B12" data-id="09551364dff2"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 61px;" data-name="Text 1" data-block-id="c294b40c2086">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 22px; color: #FFFFFF;">
+      Exhibit 3: k-Nearest Neighbors in Data Science
+    </h2>
+
+    <div style="display: flex; gap: 30px; align-items: center;">
+      <div style="width: 60%; color: #F2F4FA; font-size: 0.62em; line-height: 1.5;">
+        <p style="margin: 0 0 16px;">
+          A classification game: <b style="color: #70E6F0;">Guess the Color</b>
+        </p>
+
+        <p style="margin: 0 0 8px;">
+          Find the \(k\) nearest labeled points. Predict the most common label:
+        </p>
+        <p style="margin: 0 0 18px; text-align: center; color: #FFDB52; font-size: 1.15em;">
+          \(\hat{y}=\text{majority label among the }k\text{ nearest points}\)
+        </p>
+
+        <p style="margin: 0 0 8px;">Distance between two points in the plane:</p>
+        <p style="margin: 0 0 18px; text-align: center; color: #FFDB52; font-size: 1.15em;">
+          \(d=\sqrt{(x_1-x'_1)^2+(x_2-x'_2)^2}\)
+        </p>
+
+        <p style="margin: 0 0 12px;">
+          \(k=1\): Voronoi regions. Larger \(k\): usually a smoother boundary.
+        </p>
+        <p style="margin: 0;">
+          Change \(k\), the distance rule, and neighbor weighting live.
+        </p>
+      </div>
+
+      <div style="width: 40%; text-align: center;">
+        <img alt="Color-classification regions produced by a k-nearest neighbors model" style="display: block; width: 100%; max-width: 400px; height: auto; border: 0; margin: 0 auto;" data-lazy-loaded="" data-src="deck-74bad7/f9495b3ba72e03eee3b596e4f79c60b7.png">
+      </div>
+    </div>
+  </div>
+</div></section><section data-background-color="#0A0B12" data-id="100cb6472aba"><div class="sl-block" data-block-type="iframe" style="width: 1200px; height: 697px; left: 47px; top: 0px;" data-name="Iframe 1" data-block-id="e739703dbb50"><div class="sl-block-content" style="z-index: 11;"><iframe allow="fullscreen; autoplay; accelerometer; geolocation; gyroscope; camera; encrypted-media; microphone; midi" sandbox="allow-forms allow-scripts allow-popups allow-same-origin allow-pointer-lock allow-presentation" data-preload="true" data-autoplay="" data-lazy-loaded="" data-src="https://www.youtube.com/embed/sI2i5Vu2eog?enablejsapi=1"></iframe></div></div></section><section data-background-color="#0A0B12" data-id="97b741dae8af"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="6235110483bd">
+    <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 28px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+        <h2 style="margin: 0 0 26px; color: #FFFFFF;">
+            What happens when students can touch the math?
+        </h2>
+
+        <div style="display: flex; gap: 22px; align-items: stretch; color: #F2F4FA;">
+            <div style="box-sizing: border-box; width: 33.3%; padding: 20px; background: rgba(255,255,255,0.06); border-top: 4px solid #70E6F0;">
+                <h3 style="margin: 0 0 12px; color: #70E6F0;">Slope fields</h3>
+                <p style="margin: 0 0 12px; font-size: 0.62em; line-height: 1.45;">
+                    Change the differential equation and watch its solutions take shape.
+                </p>
+                <p style="margin: 0; color: #D5DCEC; font-size: 0.55em; line-height: 1.45;">
+                    Explore direction, equilibrium solutions, and how a starting point shapes a curve.
+                </p>
+            </div>
+
+            <div style="box-sizing: border-box; width: 33.3%; padding: 20px; background: rgba(255,255,255,0.06); border-top: 4px solid #FF78AA;">
+                <h3 style="margin: 0 0 12px; color: #FF78AA;">Lights Out</h3>
+                <p style="margin: 0 0 12px; font-size: 0.62em; line-height: 1.45;">
+                    Press the pads, watch the pattern change, and try to clear the board.
+                </p>
+                <p style="margin: 0; color: #D5DCEC; font-size: 0.55em; line-height: 1.45;">
+                    Discover how a hands-on puzzle connects to vectors and linear systems.
+                </p>
+            </div>
+
+            <div style="box-sizing: border-box; width: 33.3%; padding: 20px; background: rgba(255,255,255,0.06); border-top: 4px solid #FFDB52;">
+                <h3 style="margin: 0 0 12px; color: #FFDB52;">Guess the Color</h3>
+                <p style="margin: 0 0 12px; font-size: 0.62em; line-height: 1.45;">
+                    Move through the color space and see how the model classifies each point.
+                </p>
+                <p style="margin: 0; color: #D5DCEC; font-size: 0.55em; line-height: 1.45;">
+                    Explore how nearest neighbors shape the decision regions.
+                </p>
+            </div>
+        </div>
+
+        <p style="margin: 22px 0 0; color: #FFFFFF; font-size: 0.62em; text-align: center;">
+            Touch, experiment, notice a pattern and ask what the math can explain.
+        </p>
+    </div>
+</div></section><section data-background-color="#0A0B12" data-id="ce8685b5598e"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0px; top: 72px;" data-name="Text 1" data-block-id="aaed65172edb">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 30px 44px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p">
+    <h2 style="margin: 0 0 12px; color: #FFFFFF;">
+      Getting Started: Start with the Idea
+    </h2>
+    <p style="margin: 0 0 26px; color: #D5DCEC; font-size: 0.62em;">
+      Find something in your course students could see, change, or explore.
+    </p>
+
+    <div style="display: flex; gap: 20px; align-items: stretch; text-align: center;">
+      <div style="flex: 1; padding: 22px 18px; background: rgba(255,255,255,0.07); border-top: 4px solid #70E6F0;">
+        <div style="font-size: 1.4em; color: #70E6F0; margin-bottom: 10px;">01</div>
+        <h3 style="margin: 0 0 10px; color: #FFFFFF;">Find a visual</h3>
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.58em; line-height: 1.45;">
+          What idea in your class could students see more clearly?
+        </p>
+      </div>
+
+      <div style="align-self: center; color: #8DECF5; font-size: 1.5em;">→</div>
+
+      <div style="flex: 1; padding: 22px 18px; background: rgba(255,255,255,0.07); border-top: 4px solid #FFDB52;">
+        <div style="font-size: 1.4em; color: #FFDB52; margin-bottom: 10px;">02</div>
+        <h3 style="margin: 0 0 10px; color: #FFFFFF;">Make it interactive</h3>
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.58em; line-height: 1.45;">
+          What could students change or control to explore it?
+        </p>
+      </div>
+
+      <div style="align-self: center; color: #8DECF5; font-size: 1.5em;">→</div>
+
+      <div style="flex: 1; padding: 22px 18px; background: rgba(255,255,255,0.07); border-top: 4px solid #FF78AA;">
+        <div style="font-size: 1.4em; color: #FF78AA; margin-bottom: 10px;">03</div>
+        <h3 style="margin: 0 0 10px; color: #FFFFFF;">Build it step by step</h3>
+        <p style="margin: 0; color: #D5DCEC; font-size: 0.58em; line-height: 1.45;">
+          Learn TouchDesigner gradually. Start with one small interaction.
+        </p>
+      </div>
+    </div>
+
+    <p style="margin: 24px 0 0; text-align: center; color: #F2F4FA; font-size: 0.62em;">
+      You don’t need a complete exhibit idea on day one—start with one concept and one question.
+    </p>
+  </div>
+</div></section><section data-background-image="deck-74bad7/ed0b80076d381852ce07fc0f12a59eda.png" data-background-opacity="0.45" data-background-color="#0A0B12" data-id="a003c76d8e71"><div class="sl-block" data-block-type="text" style="width: 1280px; height: auto; left: 0; top: 190px;" data-name="Text 1" data-block-id="b9e9ba9ba365">
+  <div class="sl-block-content" style="
+    box-sizing: border-box;
+    padding: 48px 64px;
+    text-align: left;
+    background: rgba(8, 15, 30, 0.84);
+    border-left: 6px solid #4DEBFA;
+  " data-placeholder-tag="p"><h1 style="color:#FFFFFF">Please Touch the Math</h1>
+
+<h3 style="color:#8DECF5">Thank you!</h3>
+
+<p style="color:#F2F4FA; font-size:0.68em">&nbsp;</p>
+
+<p style="font-size:0.58em">&nbsp;</p></div>
+</div></section>
+			</div>
+		</div>
+
+		<script>
+			var SLConfig = {"deck": {"id":3710613,"slug":"deck-74bad7","title":"Please Touch the Math","description":"","width":1280,"height":720,"margin":0.05,"visibility":"self","published_at":null,"sanitize_messages":null,"thumbnail_url":"https://media.slid.es/thumbnails/7819ea84db8ac5c2e49785db10bb941c/thumb.jpg?1793489743","view_count":0,"user":{"id":2696400,"username":"rebinmuhammad","name":"Rebin Muhammad","description":null,"thumbnail_url":"https://lh3.googleusercontent.com/a/ACg8ocLaPwSj1HjXwDt_auU5q_tUX6eYyUmxlxIrI7ijZ9yN57xPtkBG=s96-c","account_type":"lite","team_id":null,"settings":{"id":57306192,"present_controls":true,"present_upsizing":true,"present_pointer":false,"present_notes":true,"default_deck_tag_id":null}},"background_transition":"slide","transition":"slide","theme_id":null,"theme_font":"montserrat","theme_color":"white-blue","auto_slide_interval":null,"comments_enabled":true,"forking_enabled":false,"rolling_links":false,"center":false,"shuffle":null,"should_loop":null,"share_notes":null,"slide_number":null,"slide_count":22,"rtl":false,"version":2,"collaborative":true,"deck_user_editor_limit":1,"data_updated_at":1796140195582,"content_version":162,"font_typekit":null,"font_google":null,"time_limit":null,"navigation_mode":"default","upsizing_enabled":null,"language":"en","source_deck_id":null,"notes":{"c6c7225d0682":"[~0:30] Welcome. Title, speakers, room. Plan: about 15 minutes, three short video clips.","c76c638ea507":"[~0:45] Museum framing. MoMath as the example of touch-and-experiment engagement.","7f68c22cdf12":"[~0:30] Two pieces of software. TouchDesigner is free for non-commercial use. TouchOSC is about twenty dollars. Icons are simple stand-ins, not the official logos.","583f205c2312":"[~0:30] This is the TouchOSC panel for the slope field exhibit. A student works from the iPad while the projector shows the field.","78fd5bd9a10d":"[~0:30] Pad controllers send notes; TouchDesigner reads them as button presses. The pads also light up, so the board you see is also the board you touch. Icons are drawn stand-ins.","115692d24538":"[~0:45] Ask: where are the solution curves flat? Can two solution curves cross? Students can test both by planting curves.","ed7ae0f84db9":"[~1:30] Play about a minute and a half of the slope field video. Click the picture to open it, or embed the link in slides.com.","d8eb3d7f0b3b":"[~0:30] Ask the room which equation matches which field and why: look for where f = 0 and the sign of f.","e77978cd9f8f":"[~0:45] Let the room try to answer: is it always possible? Students first play it, then ask why some boards seem impossible.","2a35552230ca":"[~0:45] Key idea: each light only cares how many of its five presses were made, and only whether that number is odd or even. That is arithmetic mod 2: 1 + 1 = 0.","b2f8e57976f0":"[~0:45] Write one equation on the board: light A is flipped by pressing A, B or C. Ask the room to write the other three. This is a linear system, just over the integers mod 2.","92811f025a34":"[~1:00] Walk the derivation slowly. Check the example live: press C flips A, C, D; press D flips B, C, D. C and D flip twice, A and B once each, so both end off.","d5b2cca06cc7":"[~0:45] Rank, null space, and a consistency condition appear naturally: b is solvable exactly when it is orthogonal to every quiet pattern. The game uses this to show a board is impossible. Mention that tiling the board gives wallpaper patterns, so the same piece also leads to symmetry groups.","72b8944532bc":"[~1:15] Play about a minute of the Lights Out video. Add the YouTube link to this picture in slides.com.","09551364dff2":"[~0:45] The vote bar in the corner shows each neighbour, nearest first. Ask: what does the boundary look like for k = 1? What happens when k is as large as the data set?","100cb6472aba":"[~1:15] Play about a minute and a quarter of the Guess the Color video. Click the picture to open it, or embed the link in slides.com.","97b741dae8af":"[~0:45] The math talk in one slide: each exhibit invites a conjecture, and each conjecture has a proof from a standard course.","ce8685b5598e":"[~0:45] Add your student responses here or on a separate slide. Leaves about two minutes for questions.","a003c76d8e71":"Thank you. Questions."}}};
+
+
+			// Use local fonts
+			SLConfig.fonts_url = 'lib/fonts/';
+		</script>
+
+		<script src="lib/reveal.js"></script>
+		<script src="lib/reveal-plugins.js"></script>
+		<script src="lib/offline.js"></script>
+
+		<!-- Initialize the presentation -->
+		<script>
+			Reveal.initialize({
+				width: 1280,
+				height: 720,
+				margin: 0.05,
+				
+
+				hash: true,
+				controls: true,
+				progress: true,
+				mouseWheel: false,
+				showNotes: false,
+				slideNumber: false,
+				fragmentInURL: true,
+
+				autoSlide: 0,
+				autoSlideStoppable: true,
+
+				autoAnimateMatcher: SL.deck.AutoAnimate.matcher,
+
+				scrollActivationWidth: null,
+
+				center: false,
+				shuffle: false,
+				loop: false,
+				rtl: false,
+				navigationMode: "default",
+
+				transition: "slide",
+				backgroundTransition: "slide",
+
+				highlight: {
+					escapeHTML: false
+				},
+
+				plugins: [ RevealZoom, RevealNotes, RevealMarkdown, RevealHighlight ]
+			});
+		</script>
+
+		
+
+
+	</body>
+</html>
